@@ -5,7 +5,7 @@
 
 ## 出典・ライセンス
 
-出典：「国土数値情報（鉄道データ）令和2年」（国土交通省）（https://nlftp.mlit.go.jp/ksj/）を加工して作成。
+出典：「国土数値情報（鉄道データ）令和2年」（国土交通省）（https://nlftp.mlit.go.jp/ksj/ ）を加工して作成。
 形状の簡略化、項目の絞り込み、駅の点データへの変換を行っています。
 
 ライセンス：CC BY 4.0（https://creativecommons.org/licenses/by/4.0/deed.ja）
